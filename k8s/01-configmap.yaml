@@ -5,4 +5,4 @@ metadata:
   namespace: task-api
 data:
   APP_ENV: "production"
-  WELCOME_MESSAGE: "Hello from Fatma - base"
+  WELCOME_MESSAGE: "Hello from Fatma - version 2"
