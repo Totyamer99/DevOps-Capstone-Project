@@ -54,15 +54,13 @@ spec:
               memory: 256Mi
           livenessProbe:
             httpGet:
-              path: /does-not-exist
-              port: http
+              path: /healthz
             initialDelaySeconds: 5
             periodSeconds: 10
           readinessProbe:
             httpGet:
               path: /readyz
-              port: http
-            periodSeconds: 5
+              path: /does-not-exist
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true
