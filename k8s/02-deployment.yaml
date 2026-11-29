@@ -52,17 +52,15 @@ spec:
               memory: 128Mi
             limits:
               memory: 256Mi
-          livenessProbe:
+                   livenessProbe:
             httpGet:
               path: /healthz
+              port: 3000
             initialDelaySeconds: 5
             periodSeconds: 10
           readinessProbe:
             httpGet:
-              path: /readyz
               path: /does-not-exist
-          securityContext:
-            allowPrivilegeEscalation: false
-            readOnlyRootFilesystem: true
-            capabilities:
-              drop: ["ALL"]
+              port: 3000
+            initialDelaySeconds: 5
+            periodSeconds: 5
